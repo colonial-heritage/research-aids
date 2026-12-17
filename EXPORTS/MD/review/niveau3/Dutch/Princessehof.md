@@ -78,7 +78,7 @@ In 2025-2026 werden ca. 360 objecten, ongeveer een vijfde van de collectie, onde
 
 ## Related Aids
 
- - [Volkenkundig Museum 'Gerardus van der Leeuw'](undefined)  
+ - [Volkenkundig Museum 'Gerardus van der Leeuw'](niveau3/Dutch/GerardusLeeuw.yml)  
 
 ## Primary sources
 
