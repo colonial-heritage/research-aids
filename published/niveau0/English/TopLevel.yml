@@ -102,6 +102,9 @@ Breakdown:
           - "Wereldmuseum Rotterdam":
               link: "niveau3/English/WMRotterdam.yml"
               rel_type: "see also"
+          - "Princessehof Ceramics Museum":
+              link: "niveau3/English/Princessehof.yml"
+              rel_type: "see also"
     - "Civil servants in colonised territories":
         link: "niveau2/English/CivilServants.yml"
         rel_type: "see also"

@@ -102,6 +102,9 @@ Breakdown:
           - "Wereldmuseum Rotterdam":
               link: "niveau3/Dutch/WMRotterdam.yml"
               rel_type: "see also"
+          - "Keramiekmuseum Princessehof":
+              link: "niveau3/Dutch/Princessehof.yml"
+              rel_type: "see also"
     - "Ambtenaren in gekoloniseerde gebieden":
         link: "niveau2/Dutch/Ambtenaren.yml"
         rel_type: "see also"
