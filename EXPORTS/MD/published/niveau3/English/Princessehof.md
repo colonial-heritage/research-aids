@@ -25,7 +25,9 @@ The core collection of non-ceramic objects is that of Van der Meulen, supplement
 __[Anne Tjibbes van der Meulen (1862–1934)](https://www.wikidata.org/wiki/Q13134628)__, originally an art teacher from Bergum, stayed in the Dutch East Indies on at least four occasions: 1889–1892 (Semarang), 1895–1905 (Batavia, Magelang, Jombang), 1909 (West Sumatra) and 1912 (Central Java and Makassar). He collected mainly in Java, Sumatra and South Sulawesi, both through trade and via European and Indonesian contacts. His collection forms the core of the non-ceramic collection: weapons, clothing, religious and everyday objects, and classical Javanese sculptures and bronzes, a number of which are rare and of high quality. For more on him, see in particular *Pasja van het Glas* (2009).
 
 __[Nanne Ottema](https://www.wikidata.org/wiki/Q13137197)__ expanded the collection to include regions largely absent from Van der Meulen’s collection, such as the Moluccas, New Guinea and Borneo. He bought items from Amsterdam ethnographic dealers such as Jacques Aalderink and Jakob Immerglück, and, as a notary, acquired objects from Frisian estate sales (public auctions of household effects). For Frisians returning from the Dutch East Indies who wished to donate, lend or sell items, the museum was the obvious choice.
+
 __Experts and intermediaries__ played a major role. The Amsterdam collector Georg Tillmann sometimes sold directly to Ottema, and the items sold by Immerglück often turned out to be duplicates from the Tillmann collection; Tillmann’s agent, C.M.A. Groenevelt, also supplied objects. Theodoor van Erp corresponded extensively with Ottema regarding classical Javanese artefacts and acted as an intermediary with other collectors. F.D.K. Bosch, head of the Archaeological Service, purchased objects for the Princessehof in the Dutch East Indies during the 1930s. A.J. de Lorm, curator of the Education Museum in The Hague, kept an eye out for Ottema between 1938 and 1946 for items coming onto the market in the west of the country.
+
 __Donors__ included former Governor-General J.P. Count van Limburg Stirum (donations in 1922 and 1926, and after his death via his widow and the Van Sminia family), traveller and entrepreneur H.F. Tillema, Wicher van der Sleen, the globetrotters L.R. Gratama and Johanna Schulz van Haegen, Bartle van der Heyde from Leeuwarden, and J.M.H. Muller-Coelingh, who donated 46 terracotta pieces from Trowulan (East Java) in 1981.
 
 ### Sources for provenance research
@@ -43,7 +45,7 @@ __Registration system and inventory cards.__ In 2025–2026 in particular, descr
 
 #### Other archives
 
-- __National Archives, The Hague.__ These include the service records of KNIL soldiers (2.10.50, [via the search tool](https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/militairen-nederlands-indie-knil-1815-1950-non-commissioned-officers-and-soldiers)), the personal records of East Indies civil servants (2.10.36.21) and the Central Archive for Special Jurisdiction (CABR), for biographical research into collectors and donors.
+- __National Archives, The Hague.__ These include the service records of KNIL soldiers (2.10.50, [via the research aid](https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/militairen-nederlands-indie-knil-1815-1950-onderofficieren-en-soldaten)), the personal records of East Indies civil servants (2.10.36.21) and the Central Archive for Special Jurisdiction (CABR), for biographical research into collectors and donors.
 - __Drents Archief, Assen.__ The fourteen travel diaries and photo albums of L.R. Gratama from his round-the-world journey 1925–1929.
 - __Wereldmuseum.__ Archives and inventory cards of the Colonial Institute and the Tillmann collection, including items that circulated between Artis, the Colonial Institute and the Princessehof.
 
@@ -52,7 +54,7 @@ __Registration system and inventory cards.__ In 2025–2026 in particular, descr
 - __J.G. Huyser et al., _Guide to the Collection of Indonesian and Chinese Art in Leeuwarden_ (1917).__ The first museum guide, and thus a snapshot of the collection at the time of the opening.
 - __A.T. van der Meulen, _The Indonesian Collection at Bergum_ (Burgum 1906).__ The catalogue of Van der Meulen’s own museum ([WorldCat](https://tresoar.on.worldcat.org/oclc/64792724)).
 - __Museum Princessehof, annual reports 1917–2012.__ These list acquisitions, donors and loans by year; a complete set of management copies is held in the Princessehof archive at Tresoar.
-- __Antoon Ott, _[The Collector’s Passion: a biography of Nanne Ottema (1874–1955)](https://doi.org/10.33612/diss.223304894)_ (PhD thesis, University of Groningen; Gorredijk: Noordboek 2022). __ The standard biography, largely based on the Ottema archive.
+- __Antoon Ott, _[The Collector’s Passion: a biography of Nanne Ottema (1874–1955)](https://doi.org/10.33612/diss.223304894)_ (PhD thesis, University of Groningen; Gorredijk: Noordboek 2022).__ The standard biography, largely based on the Ottema archive.
 - __Saskia Bak (ed.), _Nanne Ottema: a colourful collector_ (Franeker: Van Wijnen 1999).__
 - __Jill Hendriks, Peter Jan Bromhof and David McKay, _Pasja van het Glas: travelling collector Anne Tjibbes van der Meulen_ (Leiden: National Museum of Antiquities 2009).__ On Van der Meulen, accompanying the exhibition about him in 2009–2011.
 - __Masha van der Heyde, ‘From the collection of Anne Tjibbes van der Meulen: Indo-Javanese sculptures’, _Keramika_ 15:1 (2003) 12–17.__
@@ -69,7 +71,7 @@ In 2025–2026, approximately 360 objects – roughly one-fifth of the collectio
 
 - __[Princessehof: collection of objects from Indonesia](https://www.princessehof.nl/collectie/onderzoek/verzameling-objecten-uit-indonesi%C3%AB-in-de-collectie).__ The museum’s page on the collection and research, including the reports.
 - __[Ottema-Kingma Foundation](https://oks.nl/en/documentation).__ Documentation and literature on Ottema and the foundation’s collection.
-- __[Leeuwarder Courant (via Delpher)](https://www.delpher.nl/nl/kranten/results?query=&facets%5BtitleString%5D%5B%5D=Gazette+de+Leuwarde+%3D+Leeuwarder+courant&facets%5BtitleString%5D%5B%5D=Leeuwarder+Courant&facets%5BtitleString%5D%5B%5D=Leeuwarder+courant&facets%5BtitleString%5D%5B%5D=Leeuwarder+courant+%3A+main+newspaper+of+Friesland&page=1&coll=dddtitel). __ Reported regularly on acquisitions and donations.
+- __[Leeuwarder Courant (via Delpher)](https://www.delpher.nl/nl/kranten/results?query=&facets%5BtitleString%5D%5B%5D=Gazette+de+Leuwarde+%3D+Leeuwarder+courant&facets%5BtitleString%5D%5B%5D=Leeuwarder+Courant&facets%5BtitleString%5D%5B%5D=Leeuwarder+courant&facets%5BtitleString%5D%5B%5D=Leeuwarder+courant+%3A+main+newspaper+of+Friesland&page=1&coll=dddtitel).__ Reported regularly on acquisitions and donations.
 
 
 ## Related Aids
