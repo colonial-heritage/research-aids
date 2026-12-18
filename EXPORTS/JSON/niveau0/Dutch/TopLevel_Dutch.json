@@ -238,6 +238,14 @@
                                 "linkFilename": "niveau3/Dutch/WMRotterdam_Dutch",
                                 "sort_order": 24
                             }
+                        },
+                        {
+                            "Keramiekmuseum Princessehof": {
+                                "link": "niveau3/Dutch/Princessehof.yml",
+                                "rel_type": "see also",
+                                "linkFilename": "niveau3/Dutch/Princessehof_Dutch",
+                                "sort_order": 25
+                            }
                         }
                     ],
                     "linkFilename": "niveau2/Dutch/Museum_Dutch",
