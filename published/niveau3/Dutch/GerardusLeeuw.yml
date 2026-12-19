@@ -11,6 +11,9 @@ RelatedAides:
   - "Natuurhistorisch en Volkenkundig Museum Oudenbosch":
         link: "niveau3/Dutch/MOudenbosch.yml"
         rel_type: "see also"
+  - "Keramiekmuseum Princessehof":
+        link: "niveau3/Dutch/Princessehof.yml"
+        rel_type: "see also"
   - "Tropisch Landbouwmuseum":
         link: "niveau3/Dutch/TropischLandbouwMus.yml"
         rel_type: "see also"
