@@ -29,6 +29,7 @@ Theo van Baaren's personal archive also contains (limited) information about his
  - [Wageningen University & Research](niveau3/English/WageningenUniversity.yml)  
  - [Tropisch Landbouwmuseum](niveau3/English/TropischLandbouwMus.yml)  
  - [Natuurhistorisch en Volkenkundig Museum Oudenbosch](niveau3/English/MOudenbosch.yml)  
+ - [Princessehof Ceramics Museum](niveau3/English/Princessehof.yml)  
  - [University collections](niveau3/English/UniversityMus.yml)  
 
 ## Primary sources

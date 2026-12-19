@@ -27,6 +27,7 @@ Ook het persoonlijk archief van Theo van Baaren bevat (beperkte) informatie over
 
  - [Wetenschappelijk onderzoek in gekoloniseerde gebieden](niveau2/Dutch/Science.yml)  
  - [Natuurhistorisch en Volkenkundig Museum Oudenbosch](niveau3/Dutch/MOudenbosch.yml)  
+ - [Keramiekmuseum Princessehof](niveau3/Dutch/Princessehof.yml)  
  - [Tropisch Landbouwmuseum](niveau3/Dutch/TropischLandbouwMus.yml)  
  - [Universitaire collecties](niveau3/Dutch/UniversityMus.yml)  
  - [Wageningen University & Research](niveau3/Dutch/WageningenUniversity.yml)  
