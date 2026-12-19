@@ -20,11 +20,19 @@
             }
         },
         {
+            "Keramiekmuseum Princessehof": {
+                "link": "niveau3/Dutch/Princessehof.yml",
+                "rel_type": "see also",
+                "linkFilename": "niveau3/Dutch/Princessehof_Dutch",
+                "sort_order": 3
+            }
+        },
+        {
             "Tropisch Landbouwmuseum": {
                 "link": "niveau3/Dutch/TropischLandbouwMus.yml",
                 "rel_type": "see also",
                 "linkFilename": "niveau3/Dutch/TropischLandbouwMus_Dutch",
-                "sort_order": 3
+                "sort_order": 4
             }
         },
         {
@@ -32,7 +40,7 @@
                 "link": "niveau3/Dutch/UniversityMus.yml",
                 "rel_type": "see also",
                 "linkFilename": "niveau3/Dutch/UniversityMus_Dutch",
-                "sort_order": 4
+                "sort_order": 5
             }
         },
         {
@@ -40,7 +48,7 @@
                 "link": "niveau3/Dutch/WageningenUniversity.yml",
                 "rel_type": "see also",
                 "linkFilename": "niveau3/Dutch/WageningenUniversity_Dutch",
-                "sort_order": 5
+                "sort_order": 6
             }
         }
     ],
